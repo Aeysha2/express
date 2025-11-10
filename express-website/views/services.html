@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nos Services</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="/">Accueil</a>
+    <a href="/services">Nos Services</a>
+    <a href="/contact">Contactez-nous</a>
+  </nav>
+
+
+  <div class="container">
+    <h1>Nos Services</h1>
+    <p> Voici la liste de nos services professionnels et sont disponibles uniquement du <strong>lundi au vendredi, de 9h à 17h</strong>.</p>
+
+    <div class="services">
+      <div class="card">
+        <img src="/globe.png" alt="Développement Web" />
+        <h2>Développement Web</h2>
+        <p>Création de sites modernes et performants avec HTML, CSS, JavaScript, et React/Next.js.</p>
+      </div>
+
+      <div class="card">
+        <img src="/window.png" alt="Applications Web" />
+        <h2>Applications Web</h2>
+        <p>Développement d’applications dynamiques avec Node.js, Express et MongoDB.</p>
+      </div>
+
+      <div class="card">
+        <img src="/siteecom.png" alt="E-commerce" />
+        <h2>Sites E-commerce</h2>
+        <p>Conception de boutiques en ligne sécurisées avec intégration de paiements modernes.</p>
+      </div>
+
+      <div class="card">
+        <img src="/file.png" alt="Design UI/UX" />
+        <h2>Design UI / UX</h2>
+        <p>Création d’interfaces ergonomiques et esthétiques pour une expérience utilisateur optimale.</p>
+      </div>
+
+      <div class="card">
+        <img src="/blog.png" alt="SEO et Marketing" />
+        <h2>SEO & Marketing Digital</h2>
+        <p>Optimisation de votre visibilité sur le web et campagnes marketing ciblées.</p>
+      </div>
+    </div>
+  </div>
+
+  
+    <div id="footer-placeholder"></div>
+
+    <script>
+      fetch("/footer.html")
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        });
+    </script>
+    <footer>
+    © 2025 Mon Entreprise — Tous droits réservés
+  </footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Accueil</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="/">Accueil</a>
+    <a href="/services">Nos Services</a>
+    <a href="/contact">Contactez-nous</a>
+  </nav>
+
+  <h1>Bienvenue sur notre site !</h1>
+  <p>Nous sommes heureux de vous accueillir.</p>
+
+<section class="presentation">
+      <h2>Pourquoi choisir notre agence ?</h2>
+      <div class="presentation-cards">
+        <div class="card">
+          <h3>Expertise</h3>
+          <p>Notre équipe combine créativité et expérience pour offrir des solutions innovantes et performantes.</p>
+        </div>
+        <div class="card">
+          <h3>Disponibilité</h3>
+          <p>Nous sommes à votre écoute du lundi au vendredi, de 9h à 17h, pour répondre à vos besoins.</p>
+        </div>
+        <div class="card">
+          <h3>Résultats</h3>
+          <p>Nous livrons des projets de qualité qui propulsent votre entreprise vers le succès.</p>
+        </div>
+      </div>
+    </section>
+  
+    <div id="footer-placeholder"></div>
+
+    <script>
+      fetch("/footer.html")
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        });
+    </script>
+</body>
+</html>
